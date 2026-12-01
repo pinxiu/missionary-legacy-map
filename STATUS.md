@@ -1,46 +1,46 @@
 # Coverage status
 
-_Updated 2026-12-01 17:17 UTC by the status job. Correctness over speed: records are published only after
+_Updated 2026-12-01 22:42 UTC by the status job. Correctness over speed: records are published only after
 the verifier, an independent audit, and the owner's approval of the unit._
 
-**Units done:** 34 / 45  ·  **Published records:** 894  ·  **Verified, awaiting approval:** 99  ·  **Audited:** 807
+**Units done:** 34 / 45  ·  **Published records:** 895  ·  **Verified, awaiting approval:** 98  ·  **Audited:** 808
 
 | Phase | Unit | Name | State | Published | Verified | Pending | Rejected | Audit agreement | Issue |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | CN-ZJ | Zhejiang 浙江 | done | 90 | 9 | 169 | 318 | 88% | [#2](../../issues/2) |
-| 1 | CN-JS | Jiangsu 江苏 | done | 61 | 4 | 76 | 173 | 92% | [#3](../../issues/3) |
-| 1 | CN-SH | Shanghai 上海 | done | 78 | 5 | 100 | 232 | 94% | [#4](../../issues/4) |
-| 1 | CN-FJ | Fujian 福建 | done | 94 | 9 | 89 | 199 | 93% | [#5](../../issues/5) |
-| 1 | CN-GD | Guangdong 广东 | done | 72 | 7 | 78 | 175 | 91% | [#6](../../issues/6) |
-| 1 | CN-SD | Shandong 山东 | done | 74 | 4 | 73 | 165 | 98% | [#7](../../issues/7) |
-| 1 | CN-BJ | Beijing 北京 | done | 72 | 10 | 59 | 145 | 89% | [#8](../../issues/8) |
-| 1 | CN-TJ | Tianjin 天津 | done | 19 | 6 | 44 | 58 | 83% | [#9](../../issues/9) |
-| 1 | CN-HE | Hebei 河北 | done | 18 | 5 | 37 | 54 | 76% | [#10](../../issues/10) |
-| 1 | CN-HA | Henan 河南 | done | 8 | 4 | 21 | 43 | 73% | [#11](../../issues/11) |
-| 1 | CN-HB | Hubei 湖北 | done | 15 | 3 | 45 | 58 | 85% | [#12](../../issues/12) |
-| 1 | CN-HN | Hunan 湖南 | done | 17 | 4 | 25 | 34 | 81% | [#13](../../issues/13) |
-| 1 | CN-JX | Jiangxi 江西 | done | 9 | 2 | 23 | 43 | 82% | [#14](../../issues/14) |
-| 1 | CN-AH | Anhui 安徽 | done | 14 | 1 | 26 | 46 | 93% | [#15](../../issues/15) |
-| 1 | CN-SC | Sichuan 四川 | done | 31 | 1 | 63 | 98 | 97% | [#16](../../issues/16) |
-| 1 | CN-CQ | Chongqing 重庆 | done | 11 | 2 | 18 | 31 | 85% | [#17](../../issues/17) |
-| 1 | CN-YN | Yunnan 云南 | done | 8 | 7 | 18 | 74 | 56% | [#18](../../issues/18) |
-| 1 | CN-GZ | Guizhou 贵州 | done | 3 | 0 | 16 | 30 | 100% | [#19](../../issues/19) |
-| 1 | CN-GX | Guangxi 广西 | done | 15 | 1 | 11 | 30 | 94% | [#20](../../issues/20) |
-| 1 | CN-SX | Shanxi 山西 | done | 25 | 2 | 24 | 52 | 93% | [#21](../../issues/21) |
-| 1 | CN-SN | Shaanxi 陕西 | done | 20 | 3 | 11 | 49 | 91% | [#22](../../issues/22) |
-| 1 | CN-GS | Gansu 甘肃 | done | 3 | 0 | 27 | 36 | 100% | [#23](../../issues/23) |
-| 1 | CN-LN | Liaoning 辽宁 | done | 8 | 0 | 12 | 34 | 100% | [#24](../../issues/24) |
+| 1 | CN-ZJ | Zhejiang 浙江 | done | 90 | 9 | 190 | 318 | 88% | [#2](../../issues/2) |
+| 1 | CN-JS | Jiangsu 江苏 | done | 62 | 3 | 108 | 173 | 92% | [#3](../../issues/3) |
+| 1 | CN-SH | Shanghai 上海 | done | 78 | 5 | 118 | 232 | 94% | [#4](../../issues/4) |
+| 1 | CN-FJ | Fujian 福建 | done | 94 | 9 | 97 | 199 | 93% | [#5](../../issues/5) |
+| 1 | CN-GD | Guangdong 广东 | done | 72 | 7 | 81 | 175 | 91% | [#6](../../issues/6) |
+| 1 | CN-SD | Shandong 山东 | done | 74 | 4 | 87 | 165 | 98% | [#7](../../issues/7) |
+| 1 | CN-BJ | Beijing 北京 | done | 72 | 10 | 75 | 145 | 89% | [#8](../../issues/8) |
+| 1 | CN-TJ | Tianjin 天津 | done | 19 | 6 | 66 | 58 | 83% | [#9](../../issues/9) |
+| 1 | CN-HE | Hebei 河北 | done | 18 | 5 | 47 | 54 | 76% | [#10](../../issues/10) |
+| 1 | CN-HA | Henan 河南 | done | 8 | 4 | 32 | 43 | 73% | [#11](../../issues/11) |
+| 1 | CN-HB | Hubei 湖北 | done | 15 | 3 | 52 | 58 | 85% | [#12](../../issues/12) |
+| 1 | CN-HN | Hunan 湖南 | done | 17 | 4 | 39 | 34 | 81% | [#13](../../issues/13) |
+| 1 | CN-JX | Jiangxi 江西 | done | 9 | 2 | 31 | 43 | 82% | [#14](../../issues/14) |
+| 1 | CN-AH | Anhui 安徽 | done | 14 | 1 | 28 | 46 | 93% | [#15](../../issues/15) |
+| 1 | CN-SC | Sichuan 四川 | done | 31 | 1 | 74 | 98 | 97% | [#16](../../issues/16) |
+| 1 | CN-CQ | Chongqing 重庆 | done | 11 | 2 | 19 | 31 | 85% | [#17](../../issues/17) |
+| 1 | CN-YN | Yunnan 云南 | done | 8 | 7 | 56 | 74 | 56% | [#18](../../issues/18) |
+| 1 | CN-GZ | Guizhou 贵州 | done | 3 | 0 | 17 | 30 | 100% | [#19](../../issues/19) |
+| 1 | CN-GX | Guangxi 广西 | done | 15 | 1 | 16 | 30 | 94% | [#20](../../issues/20) |
+| 1 | CN-SX | Shanxi 山西 | done | 25 | 2 | 47 | 52 | 93% | [#21](../../issues/21) |
+| 1 | CN-SN | Shaanxi 陕西 | done | 20 | 3 | 18 | 49 | 91% | [#22](../../issues/22) |
+| 1 | CN-GS | Gansu 甘肃 | done | 3 | 0 | 30 | 36 | 100% | [#23](../../issues/23) |
+| 1 | CN-LN | Liaoning 辽宁 | done | 8 | 0 | 16 | 34 | 100% | [#24](../../issues/24) |
 | 1 | CN-JL | Jilin 吉林 | done | 1 | 0 | 4 | 4 | 100% | [#25](../../issues/25) |
-| 1 | CN-HL | Heilongjiang 黑龙江 | done | 10 | 0 | 2 | 16 | 100% | [#26](../../issues/26) |
-| 1 | CN-NM | Inner Mongolia 内蒙古 | done | 8 | 0 | 5 | 18 | 100% | [#27](../../issues/27) |
-| 1 | CN-NX | Ningxia 宁夏 | done | 1 | 0 | 2 | 7 | 100% | [#28](../../issues/28) |
-| 1 | CN-QH | Qinghai 青海 | done | 1 | 0 | 4 | 5 | 100% | [#29](../../issues/29) |
-| 1 | CN-XJ | Xinjiang 新疆 | done | 6 | 0 | 8 | 16 | 100% | [#30](../../issues/30) |
+| 1 | CN-HL | Heilongjiang 黑龙江 | done | 10 | 0 | 17 | 16 | 100% | [#26](../../issues/26) |
+| 1 | CN-NM | Inner Mongolia 内蒙古 | done | 8 | 0 | 10 | 18 | 100% | [#27](../../issues/27) |
+| 1 | CN-NX | Ningxia 宁夏 | done | 1 | 0 | 4 | 7 | 100% | [#28](../../issues/28) |
+| 1 | CN-QH | Qinghai 青海 | done | 1 | 0 | 8 | 5 | 100% | [#29](../../issues/29) |
+| 1 | CN-XJ | Xinjiang 新疆 | done | 6 | 0 | 14 | 16 | 100% | [#30](../../issues/30) |
 | 1 | CN-XZ | Tibet 西藏 | done | 1 | 0 | 1 | 9 | 100% | [#31](../../issues/31) |
 | 1 | CN-HI | Hainan 海南 | done | 4 | 0 | 2 | 8 | 100% | [#32](../../issues/32) |
-| 1 | HK | Hong Kong 香港 | done | 39 | 6 | 40 | 103 | 89% | [#33](../../issues/33) |
-| 1 | MO | Macau 澳门 | done | 23 | 2 | 21 | 42 | 96% | [#34](../../issues/34) |
-| 1 | TW | Taiwan 台湾 | done | 35 | 2 | 28 | 82 | 95% | [#35](../../issues/35) |
+| 1 | HK | Hong Kong 香港 | done | 39 | 6 | 46 | 103 | 89% | [#33](../../issues/33) |
+| 1 | MO | Macau 澳门 | done | 23 | 2 | 30 | 42 | 96% | [#34](../../issues/34) |
+| 1 | TW | Taiwan 台湾 | done | 35 | 2 | 30 | 82 | 95% | [#35](../../issues/35) |
 | 2 | W-EAS | East Asia (Korea, Japan, Mongolia) 东亚（朝鲜半岛、日本、蒙古） | in-progress | 0 | 0 | 0 | 0 | — | [#36](../../issues/36) |
 | 2 | W-SEA | Southeast Asia 东南亚 | todo |  |  |  |  |  | [#37](../../issues/37) |
 | 2 | W-SAS | South Asia 南亚 | todo |  |  |  |  |  | [#38](../../issues/38) |
