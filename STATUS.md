@@ -1,6 +1,6 @@
 # Coverage status
 
-_Updated 2026-12-02 08:46 UTC by the status job. Correctness over speed: records are published only after
+_Updated 2026-12-02 12:56 UTC by the status job. Correctness over speed: records are published only after
 the verifier, an independent audit, and the owner's approval of the unit._
 
 **Units done:** 34 / 45  ·  **Published records:** 896  ·  **Verified, awaiting approval:** 97  ·  **Audited:** 809
@@ -12,7 +12,7 @@ the verifier, an independent audit, and the owner's approval of the unit._
 | 1 | CN-SH | Shanghai 上海 | done | 79 | 4 | 125 | 232 | 95% | [#4](../../issues/4) |
 | 1 | CN-FJ | Fujian 福建 | done | 94 | 9 | 109 | 199 | 93% | [#5](../../issues/5) |
 | 1 | CN-GD | Guangdong 广东 | done | 72 | 7 | 89 | 175 | 91% | [#6](../../issues/6) |
-| 1 | CN-SD | Shandong 山东 | done | 74 | 4 | 118 | 165 | 98% | [#7](../../issues/7) |
+| 1 | CN-SD | Shandong 山东 | done | 74 | 4 | 135 | 165 | 98% | [#7](../../issues/7) |
 | 1 | CN-BJ | Beijing 北京 | done | 72 | 10 | 83 | 145 | 89% | [#8](../../issues/8) |
 | 1 | CN-TJ | Tianjin 天津 | done | 19 | 6 | 72 | 58 | 83% | [#9](../../issues/9) |
 | 1 | CN-HE | Hebei 河北 | done | 18 | 5 | 55 | 54 | 76% | [#10](../../issues/10) |
