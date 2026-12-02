@@ -1,17 +1,17 @@
 # Coverage status
 
-_Updated 2026-12-02 18:09 UTC by the status job. Correctness over speed: records are published only after
+_Updated 2026-12-02 22:43 UTC by the status job. Correctness over speed: records are published only after
 the verifier, an independent audit, and the owner's approval of the unit._
 
-**Units done:** 34 / 45  ·  **Published records:** 896  ·  **Verified, awaiting approval:** 106  ·  **Audited:** 809
+**Units done:** 34 / 45  ·  **Published records:** 897  ·  **Verified, awaiting approval:** 105  ·  **Audited:** 810
 
 | Phase | Unit | Name | State | Published | Verified | Pending | Rejected | Audit agreement | Issue |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | CN-ZJ | Zhejiang 浙江 | done | 90 | 9 | 190 | 319 | 88% | [#2](../../issues/2) |
-| 1 | CN-JS | Jiangsu 江苏 | done | 62 | 3 | 109 | 174 | 92% | [#3](../../issues/3) |
+| 1 | CN-JS | Jiangsu 江苏 | done | 63 | 2 | 109 | 174 | 92% | [#3](../../issues/3) |
 | 1 | CN-SH | Shanghai 上海 | done | 79 | 4 | 121 | 236 | 95% | [#4](../../issues/4) |
 | 1 | CN-FJ | Fujian 福建 | done | 94 | 9 | 108 | 200 | 93% | [#5](../../issues/5) |
-| 1 | CN-GD | Guangdong 广东 | done | 72 | 8 | 84 | 179 | 91% | [#6](../../issues/6) |
+| 1 | CN-GD | Guangdong 广东 | done | 72 | 8 | 85 | 179 | 91% | [#6](../../issues/6) |
 | 1 | CN-SD | Shandong 山东 | done | 74 | 4 | 134 | 166 | 98% | [#7](../../issues/7) |
 | 1 | CN-BJ | Beijing 北京 | done | 72 | 10 | 81 | 147 | 89% | [#8](../../issues/8) |
 | 1 | CN-TJ | Tianjin 天津 | done | 19 | 7 | 71 | 58 | 83% | [#9](../../issues/9) |
@@ -38,7 +38,7 @@ the verifier, an independent audit, and the owner's approval of the unit._
 | 1 | CN-XJ | Xinjiang 新疆 | done | 6 | 0 | 19 | 16 | 100% | [#30](../../issues/30) |
 | 1 | CN-XZ | Tibet 西藏 | done | 1 | 0 | 2 | 9 | 100% | [#31](../../issues/31) |
 | 1 | CN-HI | Hainan 海南 | done | 4 | 0 | 4 | 8 | 100% | [#32](../../issues/32) |
-| 1 | HK | Hong Kong 香港 | done | 39 | 8 | 87 | 103 | 89% | [#33](../../issues/33) |
+| 1 | HK | Hong Kong 香港 | done | 39 | 8 | 88 | 103 | 89% | [#33](../../issues/33) |
 | 1 | MO | Macau 澳门 | done | 23 | 3 | 47 | 42 | 96% | [#34](../../issues/34) |
 | 1 | TW | Taiwan 台湾 | done | 35 | 4 | 55 | 86 | 95% | [#35](../../issues/35) |
 | 2 | W-EAS | East Asia (Korea, Japan, Mongolia) 东亚（朝鲜半岛、日本、蒙古） | in-progress | 0 | 0 | 0 | 0 | — | [#36](../../issues/36) |
