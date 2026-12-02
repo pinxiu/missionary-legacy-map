@@ -223,6 +223,49 @@ regions:
         max_pages: 2
         language: zh
         # 湖山堂 also has post-1952 paragraphs; skip them (policy rule 2)
+      - name: A. E. Moule, Half a Century in China (Hodder & Stoughton, 1911) — Internet Archive
+        start_urls:
+          - https://archive.org/stream/cu31924023123007/cu31924023123007_djvu.txt
+        follow: []
+        max_pages: 1
+        language: en
+        kind: book   # memoir of a CMS missionary resident at Hangchow; ch. VI "Inland Cities: Hangchow and Chuki"; Cornell scan
+      - name: A. C. Moule, Christians in China before the Year 1550 (SPCK, 1930) — Internet Archive
+        start_urls:
+          - https://archive.org/stream/christiansinchin00moul/christiansinchin00moul_djvu.txt
+        follow: []
+        max_pages: 1
+        language: en
+        kind: book   # scholarly source edition; Yuan-era Church of the East and Franciscans at Hang-chou (Khansa/Quinsai); Princeton Theological Seminary scan
+      - name: Wikisource — period missionary surveys of Chekiang (Broomhall 1907; Twentieth Century Impressions 1908)
+        start_urls:
+          - https://en.wikisource.org/wiki/The_Chinese_Empire._A_General_%26_Missionary_Survey/The_Province_of_Chekiang
+          - https://en.wikisource.org/wiki/Twentieth_Century_Impressions_of_Hongkong,_Shanghai,_and_other_Treaty_Ports_of_China/The_Anglican_Communion
+        follow: []
+        max_pages: 2
+        language: en
+        kind: book   # transcribed period works: societies and stations at Hangchow; CMS opened 1864, Main's medical mission
+      - name: Wikipedia (EN) — Hangzhou missionaries and the Catholic jurisdiction (J. L. Stuart, Hudson Taylor, Archdiocese)
+        start_urls:
+          - https://en.wikipedia.org/wiki/John_Leighton_Stuart
+          - https://en.wikipedia.org/wiki/Hudson_Taylor
+          - https://en.wikipedia.org/wiki/Archdiocese_of_Hangzhou
+        follow: []
+        max_pages: 3
+        language: en
+        # Stuart born at Hangzhou 1876; Lammermuir Party at Xin Kai Long 1866-68; vicariate dates 1910/1924/1946.
+        # All three have post-1952 paragraphs (later bishops, Stuart's later life); skip them (policy rule 2)
+      - name: Wikipedia (ZH) — Hangzhou Catholic and Protestant history (天主教杭州总教区, 李之藻, 司徒雷登, 戴德生)
+        start_urls:
+          - https://zh.wikipedia.org/wiki/天主教杭州总教区
+          - https://zh.wikipedia.org/wiki/李之藻
+          - https://zh.wikipedia.org/wiki/司徒雷登
+          - https://zh.wikipedia.org/wiki/戴德生
+        follow: []
+        max_pages: 4
+        language: zh
+        # 天主教杭州总教区: 1627 武林门 church, vicariate history; 戴德生: 内地会 first station 杭州新巷 1866.
+        # Both include present-day figures/rebuilds (2021 statistics, 崇一堂 rebuilt); skip them (policy rule 2)
 
   zhejiang:
     # Province-wide crawl (coverage unit CN-ZJ). Each extracted site is assigned to its city (prefecture) by the extractor.
