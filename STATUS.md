@@ -1,6 +1,6 @@
 # Coverage status
 
-_Updated 2026-12-03 13:27 UTC by the status job. Correctness over speed: records are published only after
+_Updated 2026-12-03 18:32 UTC by the status job. Correctness over speed: records are published only after
 the verifier, an independent audit, and the owner's approval of the unit._
 
 **Units done:** 34 / 45  ·  **Published records:** 897  ·  **Verified, awaiting approval:** 128  ·  **Audited:** 810
@@ -10,7 +10,7 @@ the verifier, an independent audit, and the owner's approval of the unit._
 | 1 | CN-ZJ | Zhejiang 浙江 | done | 90 | 10 | 185 | 323 | 88% | [#2](../../issues/2) |
 | 1 | CN-JS | Jiangsu 江苏 | done | 63 | 3 | 105 | 177 | 92% | [#3](../../issues/3) |
 | 1 | CN-SH | Shanghai 上海 | done | 79 | 8 | 112 | 241 | 95% | [#4](../../issues/4) |
-| 1 | CN-FJ | Fujian 福建 | done | 94 | 14 | 101 | 203 | 93% | [#5](../../issues/5) |
+| 1 | CN-FJ | Fujian 福建 | done | 94 | 14 | 102 | 203 | 93% | [#5](../../issues/5) |
 | 1 | CN-GD | Guangdong 广东 | done | 72 | 8 | 81 | 183 | 91% | [#6](../../issues/6) |
 | 1 | CN-SD | Shandong 山东 | done | 74 | 5 | 130 | 169 | 98% | [#7](../../issues/7) |
 | 1 | CN-BJ | Beijing 北京 | done | 72 | 11 | 80 | 148 | 89% | [#8](../../issues/8) |
@@ -38,7 +38,7 @@ the verifier, an independent audit, and the owner's approval of the unit._
 | 1 | CN-XJ | Xinjiang 新疆 | done | 6 | 0 | 19 | 16 | 100% | [#30](../../issues/30) |
 | 1 | CN-XZ | Tibet 西藏 | done | 1 | 0 | 2 | 9 | 100% | [#31](../../issues/31) |
 | 1 | CN-HI | Hainan 海南 | done | 4 | 0 | 4 | 8 | 100% | [#32](../../issues/32) |
-| 1 | HK | Hong Kong 香港 | done | 39 | 10 | 84 | 105 | 89% | [#33](../../issues/33) |
+| 1 | HK | Hong Kong 香港 | done | 39 | 10 | 88 | 105 | 89% | [#33](../../issues/33) |
 | 1 | MO | Macau 澳门 | done | 23 | 4 | 45 | 43 | 96% | [#34](../../issues/34) |
 | 1 | TW | Taiwan 台湾 | done | 35 | 4 | 54 | 87 | 95% | [#35](../../issues/35) |
 | 2 | W-EAS | East Asia (Korea, Japan, Mongolia) 东亚（朝鲜半岛、日本、蒙古） | in-progress | 0 | 0 | 0 | 0 | — | [#36](../../issues/36) |
