@@ -1,6 +1,6 @@
 # Coverage status
 
-_Updated 2026-12-03 09:14 UTC by the status job. Correctness over speed: records are published only after
+_Updated 2026-12-03 13:27 UTC by the status job. Correctness over speed: records are published only after
 the verifier, an independent audit, and the owner's approval of the unit._
 
 **Units done:** 34 / 45  ·  **Published records:** 897  ·  **Verified, awaiting approval:** 128  ·  **Audited:** 810
