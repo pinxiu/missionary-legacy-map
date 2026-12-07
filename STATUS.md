@@ -1,14 +1,14 @@
 # Coverage status
 
-_Updated 2026-12-07 15:13 UTC by the status job. Correctness over speed: records are published only after
+_Updated 2026-12-07 20:04 UTC by the status job. Correctness over speed: records are published only after
 the verifier, an independent audit, and the owner's approval of the unit._
 
-**Units done:** 34 / 45  ·  **Published records:** 898  ·  **Verified, awaiting approval:** 150  ·  **Audited:** 811
+**Units done:** 34 / 45  ·  **Published records:** 905  ·  **Verified, awaiting approval:** 143  ·  **Audited:** 819
 
 | Phase | Unit | Name | State | Published | Verified | Pending | Rejected | Audit agreement | Issue |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | CN-ZJ | Zhejiang 浙江 | done | 91 | 12 | 176 | 330 | 89% | [#2](../../issues/2) |
-| 1 | CN-JS | Jiangsu 江苏 | done | 63 | 7 | 102 | 177 | 92% | [#3](../../issues/3) |
+| 1 | CN-ZJ | Zhejiang 浙江 | done | 94 | 9 | 176 | 330 | 89% | [#2](../../issues/2) |
+| 1 | CN-JS | Jiangsu 江苏 | done | 67 | 3 | 102 | 177 | 91% | [#3](../../issues/3) |
 | 1 | CN-SH | Shanghai 上海 | done | 79 | 11 | 107 | 244 | 95% | [#4](../../issues/4) |
 | 1 | CN-FJ | Fujian 福建 | done | 94 | 16 | 97 | 207 | 93% | [#5](../../issues/5) |
 | 1 | CN-GD | Guangdong 广东 | done | 72 | 10 | 79 | 183 | 91% | [#6](../../issues/6) |
