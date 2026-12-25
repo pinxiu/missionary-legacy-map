@@ -223,6 +223,49 @@ regions:
         max_pages: 2
         language: zh
         # 湖山堂 also has post-1952 paragraphs; skip them (policy rule 2)
+      - name: Wikipedia (ZH) — Guangji leprosarium, Catholic diocese and Jesuits buried at Hangzhou (松木场分院, 杭州总教区, 郭居静, 金尼阁)
+        start_urls:
+          - https://zh.wikipedia.org/wiki/广济医院松木场分院旧址
+          - https://zh.wikipedia.org/wiki/天主教杭州总教区
+          - https://zh.wikipedia.org/wiki/郭居静
+          - https://zh.wikipedia.org/wiki/金尼阁
+        follow: []
+        max_pages: 4
+        language: zh
+        kind: web   # 松木场分院 (1914 CMS leprosarium, St John's chapel) cites the 2013 Hangzhou heritage list; diocese page has post-1952 parts to skip
+      - name: Wikipedia (EN) — Sicheng Church and Jesuits who died at Hangzhou (Cattaneo, Trigault, Intorcetta)
+        start_urls:
+          - https://en.wikipedia.org/wiki/Christ%27s_Church,_Shangcheng_District
+          - https://en.wikipedia.org/wiki/Lazzaro_Cattaneo
+          - https://en.wikipedia.org/wiki/Nicolas_Trigault
+          - https://en.wikipedia.org/wiki/Prospero_Intorcetta
+        follow: []
+        max_pages: 4
+        language: en
+        kind: web   # 思澄堂 (Presbyterian, 1864 / rebuilt 1927); Jesuit residence, printing and burials at Hangzhou 1611-1696
+      - name: Chester, Lights and Shadows of Mission Work in the Far East (1899) — Internet Archive
+        start_urls:
+          - https://archive.org/stream/cu31924022919793/cu31924022919793_djvu.txt
+        follow: []
+        max_pages: 1
+        language: en
+        kind: book   # Southern Presbyterian secretary's 1897 visit (Cornell scan): Hangchow church, pastor Dzen, girls' boarding school
+      - name: 杭州网 — Hangzhou heritage-bureau articles on the Guangji Hospital (广济医院, 宝石山 inscription, 松木场)
+        start_urls:
+          - https://hznews.hangzhou.com.cn/wghz/content/2018-02/05/content_6792219_0.htm
+          - https://hznews.hangzhou.com.cn/wghz/content/2017-08/24/content_6636489.htm
+          - https://hznews.hangzhou.com.cn/wghz/content/2017-08/24/content_6636489_2.htm
+        follow: []
+        max_pages: 3
+        language: zh
+        kind: web   # 2018 piece by 杭州市园林文物局 staff; 2017 piece compiled from 杭州历史建筑: 1869 opium refuge, Baochu sanatorium, 马市街 villas
+      - name: Boston College Ricci Institute, Beyond Ricci — Hangzhou
+        start_urls:
+          - https://beyondricci.bc.edu/places/hangzhou/
+        follow: []
+        max_pages: 1
+        language: en
+        kind: institution   # short scholarly overview: Yang Tingyun, Li Zhizao, the Jesuit base and church on the west side of the city
 
   zhejiang:
     # Province-wide crawl (coverage unit CN-ZJ). Each extracted site is assigned to its city (prefecture) by the extractor.
