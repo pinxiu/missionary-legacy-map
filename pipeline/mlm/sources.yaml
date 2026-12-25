@@ -223,6 +223,62 @@ regions:
         max_pages: 2
         language: zh
         # 湖山堂 also has post-1952 paragraphs; skip them (policy rule 2)
+      - name: Bird, The Yangtze Valley and Beyond (John Murray, 1899) — Internet Archive
+        start_urls:
+          - https://archive.org/stream/yangtzevalleybe00bird/yangtzevalleybe00bird_djvu.txt
+        follow: []
+        max_pages: 1
+        language: en
+        kind: book   # Smithsonian scan; ch. III "Hangchow" and ch. IV "The Hangchow Medical Mission Hospitals" (CMS hospital, opium refuge, leper hospitals, 1898 figures)
+      - name: Wikipedia (EN) — Jesuits who died at Hangzhou, CMS hospital doctor Sturton, Sicheng Church
+        start_urls:
+          - https://en.wikipedia.org/wiki/Lazzaro_Cattaneo
+          - https://en.wikipedia.org/wiki/Nicolas_Trigault
+          - https://en.wikipedia.org/wiki/Prospero_Intorcetta
+          - https://en.wikipedia.org/wiki/Stephen_Douglas_Sturton
+          - https://en.wikipedia.org/wiki/Christ%27s_Church,_Shangcheng_District
+        follow: []
+        max_pages: 5
+        language: en
+        # Cattaneo (Hangzhou 1622-40), Trigault (d. Hangzhou 1628), Intorcetta (buried Hangzhou); Sturton (CMS hospital 1921-51,
+        # Hangchow Medical Training College); 思澄堂 (Presbyterian, 1864 / rebuilt 1927). Skip post-1952 lines (policy rule 2)
+      - name: Wikipedia (ZH) — Jesuit founders of the Hangzhou mission (郭居静, 金尼阁)
+        start_urls:
+          - https://zh.wikipedia.org/wiki/郭居静
+          - https://zh.wikipedia.org/wiki/金尼阁
+        follow: []
+        max_pages: 2
+        language: zh
+        # 1611 opening of the Hangzhou mission at Li Zhizao's invitation; burials at 大方井 Jesuit cemetery
+      - name: Presbyterian Historical Society — Lautenschlager Family Papers (RG 235)
+        start_urls:
+          - https://pcusa.org/historical-society/collections/research-tools/guides-archival-collections/rg-235
+        follow: []
+        max_pages: 1
+        language: en
+        kind: archive   # finding aid: biographical note on PCUSA teachers at Hangchow Christian College 1922-1951 (war closure 1937, relief work)
+      - name: Broomhall (ed.), The Chinese Empire, a General & Missionary Survey (1907), "The Province of Chekiang" — Wikisource
+        start_urls:
+          - https://en.wikisource.org/wiki/The_Chinese_Empire._A_General_%26_Missionary_Survey/The_Province_of_Chekiang
+        follow: []
+        max_pages: 1
+        language: en
+        kind: book   # CIM-edited period survey; Burdon's 1859 Hangchow residence, which societies ran schools/hospitals in Hangchow
+      - name: Twentieth Century Impressions of Hongkong, Shanghai and other Treaty Ports (1908), "The Anglican Communion" — Wikisource
+        start_urls:
+          - https://en.wikisource.org/wiki/Twentieth_Century_Impressions_of_Hongkong,_Shanghai,_and_other_Treaty_Ports_of_China/The_Anglican_Communion
+        follow: []
+        max_pages: 1
+        language: en
+        kind: book   # period reference (Lloyd's); CMS Hangchow opened by G. E. Moule 1864, Hangchow medical mission
+      - name: 杭州网 微观杭州 — 隐蔽的旧"二院"曾经是"东方最好的医院" (杭州市园林文物局 authors, 2018)
+        start_urls:
+          - https://hznews.hangzhou.com.cn/wghz/content/2018-02/05/content_6792219_0.htm
+        follow: []
+        max_pages: 1
+        language: zh
+        kind: institution   # by Hangzhou Gardens & Cultural Relics Bureau staff; 广济医院 1869 origin, 1884 rebuild, leper hospital by 保俶塔,
+        # 松木场分院旧址 (桃园新村建筑群), Main's 1881-1926 tenure; popular article without footnotes, corroborate dates
 
   zhejiang:
     # Province-wide crawl (coverage unit CN-ZJ). Each extracted site is assigned to its city (prefecture) by the extractor.
