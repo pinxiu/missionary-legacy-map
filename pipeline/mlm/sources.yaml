@@ -223,6 +223,51 @@ regions:
         max_pages: 2
         language: zh
         # 湖山堂 also has post-1952 paragraphs; skip them (policy rule 2)
+      - name: Wikipedia (ZH) — CMS, CIM and Presbyterian buildings (都克堂, 信一堂, 敬一堂, 中国神学院, 思恭堂)
+        start_urls:
+          - https://zh.wikipedia.org/wiki/都克堂
+          - https://zh.wikipedia.org/wiki/信一堂
+          - https://zh.wikipedia.org/wiki/敬一堂_(杭州)
+          - https://zh.wikipedia.org/wiki/中国神学院
+          - https://zh.wikipedia.org/wiki/思恭堂
+        follow: []
+        max_pages: 5
+        language: zh
+        # 信一堂/敬一堂/中国神学院 cite 马时雍《杭州的寺庙教堂》(2004); 都克堂 cites the 2006 national heritage list; skip post-1952 lines
+      - name: Wikipedia (EN) — Hangzhou missionaries (James Galt, R. J. McMullen, Lammermuir Party, Jennie Faulding Taylor)
+        start_urls:
+          - https://en.wikipedia.org/wiki/James_Galt_(missionary)
+          - https://en.wikipedia.org/wiki/Robert_J._McMullen
+          - https://en.wikipedia.org/wiki/Lammermuir_Party
+          - https://en.wikipedia.org/wiki/Jennie_Faulding_Taylor
+        follow: []
+        max_pages: 4
+        language: en
+        # CMS opium hospital 1871; Hangchow Christian College president 1938-42; CIM at 1 Xin Kai Long (New Lane) from Dec 1866
+      - name: Who's Who in the Far East (1906-7) — Hangchow missionaries (Herriott, Main, G. E. Moule) — Wikisource
+        start_urls:
+          - https://en.wikisource.org/wiki/Who%27s_Who_in_the_Far_East/HERRIOTT,_Rev._Clarence_Dillaway
+          - https://en.wikisource.org/wiki/Who%27s_Who_in_the_Far_East/MAIN,_Dr._David_Duncan
+          - https://en.wikisource.org/wiki/Who%27s_Who_in_the_Far_East/MOULE,_Rt._Rev._George_Evans
+        follow: []
+        max_pages: 3
+        language: en
+        kind: book   # period biographical reference; short entries
+      - name: 杭州网 (Hangzhou.com.cn) — 之江大学 old in-city site and campus buildings
+        start_urls:
+          - https://hznews.hangzhou.com.cn/chengshi/content/2015-12/20/content_6017916.htm
+          - https://hznews.hangzhou.com.cn/wghz/content/2018-09/12/content_7066424_2.htm
+        follow: []
+        max_pages: 2
+        language: zh
+        # 都市快报 (2015): 育英书院 at 皮市巷/大塔儿巷 with a 美国北长老会 boundary stone; 2018 page 2: original names of campus houses
+      - name: Kahler, My Holidays in China (Shanghai, 1895) — Internet Archive
+        start_urls:
+          - https://archive.org/stream/myholidaysinchi00kahlgoog/myholidaysinchi00kahlgoog_djvu.txt
+        follow: []
+        max_pages: 1
+        language: en
+        kind: book   # period travel account; Hangchow chapters: CMS hospital under Dr Main, Presbyterian (North/South) missions; noisy OCR
 
   zhejiang:
     # Province-wide crawl (coverage unit CN-ZJ). Each extracted site is assigned to its city (prefecture) by the extractor.
