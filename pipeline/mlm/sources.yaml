@@ -223,6 +223,42 @@ regions:
         max_pages: 2
         language: zh
         # 湖山堂 also has post-1952 paragraphs; skip them (policy rule 2)
+      - name: Moule, New China and Old (Seeley, 1891) — Internet Archive
+        start_urls:
+          - https://archive.org/stream/cu31924023225950/cu31924023225950_djvu.txt
+        follow: []
+        max_pages: 1
+        language: en
+        kind: book   # CMS archdeacon; ch. II "An Inland City. Hangchow": 1870s dispute over CMS mission-house sites, move inside the walls; Cornell scan
+      - name: Chester, Lights and Shadows of Mission Work in the Far East (1899) — Internet Archive
+        start_urls:
+          - https://archive.org/stream/cu31924022919793/cu31924022919793_djvu.txt
+        follow: []
+        max_pages: 1
+        language: en
+        kind: book   # PCUS Secretary of Foreign Missions, 1897 visit: Southern Presbyterian Hangchow church and girls' boarding school; Cornell scan
+      - name: 浙江通志 (雍正, 四庫全書本) 卷217 — Wikisource (天后宫, former Hangzhou 天主堂)
+        start_urls:
+          - https://zh.wikisource.org/wiki/浙江通志_(四庫全書本)/卷217
+        follow: []
+        max_pages: 1
+        language: zh
+        kind: gazetteer   # provincial gazetteer: 雍正九年 (1731) conversion of the Wulin Gate 天主堂 into the 天后宫, with Li Wei's stele text; rest of the juan is temples
+      - name: 申報 1884-09-22 and 1886-04-01 — Wikisource (Hangzhou 天主堂 at 仁和倉橋)
+        start_urls:
+          - https://zh.wikisource.org/wiki/申報/1884/09/22
+          - https://zh.wikisource.org/wiki/申報/1886/04/01
+        follow: []
+        max_pages: 2
+        language: zh
+        kind: newspaper   # period reports: site returned to the Catholic mission in the Tongzhi era, its schools, foundling home, opium refuge; each issue has one Hangzhou item
+      - name: 王之春, 清朝柔遠記 (c. 1879) 卷四 — Wikisource
+        start_urls:
+          - https://zh.wikisource.org/wiki/清朝柔遠記/卷04
+        follow: []
+        max_pages: 1
+        language: zh
+        kind: book   # Qing official's chronicle: dates the closure 雍正八年 (1730), a year before the gazetteer; keep both (rule 3)
 
   zhejiang:
     # Province-wide crawl (coverage unit CN-ZJ). Each extracted site is assigned to its city (prefecture) by the extractor.
