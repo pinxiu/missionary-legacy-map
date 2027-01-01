@@ -1,6 +1,6 @@
 # Coverage status
 
-_Updated 2027-01-01 05:58 UTC by the status job. Correctness over speed: records are published only after
+_Updated 2027-01-01 11:15 UTC by the status job. Correctness over speed: records are published only after
 the verifier, an independent audit, and the owner's approval of the unit._
 
 **Units done:** 34 / 45  ·  **Published records:** 964  ·  **Verified, awaiting approval:** 139  ·  **Audited:** 890
@@ -17,7 +17,7 @@ the verifier, an independent audit, and the owner's approval of the unit._
 | 1 | CN-TJ | Tianjin 天津 | done | 24 | 8 | 72 | 62 | 83% | [#9](../../issues/9) |
 | 1 | CN-HE | Hebei 河北 | done | 19 | 6 | 73 | 65 | 77% | [#10](../../issues/10) |
 | 1 | CN-HA | Henan 河南 | done | 8 | 4 | 30 | 47 | 67% | [#11](../../issues/11) |
-| 1 | CN-HB | Hubei 湖北 | done | 16 | 6 | 63 | 65 | 86% | [#12](../../issues/12) |
+| 1 | CN-HB | Hubei 湖北 | done | 16 | 6 | 64 | 65 | 86% | [#12](../../issues/12) |
 | 1 | CN-HN | Hunan 湖南 | done | 17 | 4 | 36 | 39 | 81% | [#13](../../issues/13) |
 | 1 | CN-JX | Jiangxi 江西 | done | 9 | 4 | 32 | 51 | 82% | [#14](../../issues/14) |
 | 1 | CN-AH | Anhui 安徽 | done | 14 | 3 | 17 | 60 | 93% | [#15](../../issues/15) |
