@@ -1,6 +1,6 @@
 # Coverage status
 
-_Updated 2027-01-01 21:06 UTC by the status job. Correctness over speed: records are published only after
+_Updated 2027-01-02 01:26 UTC by the status job. Correctness over speed: records are published only after
 the verifier, an independent audit, and the owner's approval of the unit._
 
 **Units done:** 34 / 45  ·  **Published records:** 964  ·  **Verified, awaiting approval:** 139  ·  **Audited:** 890
@@ -11,7 +11,7 @@ the verifier, an independent audit, and the owner's approval of the unit._
 | 1 | CN-JS | Jiangsu 江苏 | done | 71 | 5 | 128 | 180 | 89% | [#3](../../issues/3) |
 | 1 | CN-SH | Shanghai 上海 | done | 89 | 9 | 105 | 255 | 90% | [#4](../../issues/4) |
 | 1 | CN-FJ | Fujian 福建 | done | 111 | 4 | 96 | 214 | 95% | [#5](../../issues/5) |
-| 1 | CN-GD | Guangdong 广东 | done | 82 | 6 | 66 | 200 | 91% | [#6](../../issues/6) |
+| 1 | CN-GD | Guangdong 广东 | done | 82 | 6 | 67 | 200 | 91% | [#6](../../issues/6) |
 | 1 | CN-SD | Shandong 山东 | done | 77 | 7 | 132 | 175 | 96% | [#7](../../issues/7) |
 | 1 | CN-BJ | Beijing 北京 | done | 77 | 7 | 85 | 157 | 88% | [#8](../../issues/8) |
 | 1 | CN-TJ | Tianjin 天津 | done | 24 | 8 | 73 | 62 | 83% | [#9](../../issues/9) |
@@ -37,7 +37,7 @@ the verifier, an independent audit, and the owner's approval of the unit._
 | 1 | CN-QH | Qinghai 青海 | done | 1 | 0 | 8 | 5 | 100% | [#29](../../issues/29) |
 | 1 | CN-XJ | Xinjiang 新疆 | done | 6 | 0 | 22 | 16 | 100% | [#30](../../issues/30) |
 | 1 | CN-XZ | Tibet 西藏 | done | 1 | 0 | 3 | 9 | 100% | [#31](../../issues/31) |
-| 1 | CN-HI | Hainan 海南 | done | 4 | 0 | 5 | 8 | 100% | [#32](../../issues/32) |
+| 1 | CN-HI | Hainan 海南 | done | 4 | 0 | 7 | 8 | 100% | [#32](../../issues/32) |
 | 1 | HK | Hong Kong 香港 | done | 39 | 15 | 94 | 111 | 89% | [#33](../../issues/33) |
 | 1 | MO | Macau 澳门 | done | 23 | 6 | 55 | 46 | 96% | [#34](../../issues/34) |
 | 1 | TW | Taiwan 台湾 | done | 35 | 6 | 52 | 91 | 95% | [#35](../../issues/35) |
