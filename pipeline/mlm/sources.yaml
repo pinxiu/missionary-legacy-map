@@ -223,6 +223,28 @@ regions:
         max_pages: 2
         language: zh
         # 湖山堂 also has post-1952 paragraphs; skip them (policy rule 2)
+      - name: International Leprosy Association, History of Leprosy — Hangchow Leper Hospital
+        start_urls:
+          - https://leprosyhistory.org/archive/archive354/
+        follow: []
+        max_pages: 1
+        language: en
+        kind: archive   # ILA/Sasakawa database entry: Main's CMS leper hospital, moves 1897 and 1914; cites Leper Quarterly 1927
+      - name: 浙江大学离退休工作处 — 李乐鹏《之江大学旧址追忆》(2014)
+        start_urls:
+          - http://www.ltx.zju.edu.cn/2014/0616/c31847a1314759/page.htm
+        follow: []
+        max_pages: 1
+        language: zh
+        kind: institution   # ZJU office article: 崇信义塾 1845 → 皮市巷/大塔儿巷 1867 → 秦望山 1911, campus buildings; site is HTTP-only
+      - name: Hong Kong Baptist University Library — Chinese Missionary Art Collection (Hangchow items)
+        start_urls:
+          - https://bcc.lib.hkbu.edu.hk/artcollection/266-00951-c441/
+          - https://bcc.lib.hkbu.edu.hk/artcollection/371-6-h193/
+        follow: []
+        max_pages: 2
+        language: en
+        kind: archive   # catalogue records of CMS postcards; period Chinese names 大英廣濟院, 杭州之江大學; the college caption wrongly says "Yangtze"
 
   zhejiang:
     # Province-wide crawl (coverage unit CN-ZJ). Each extracted site is assigned to its city (prefecture) by the extractor.
